@@ -5,7 +5,7 @@ from datetime import date
 import telebot
 from telebot import types
 
-TOKEN = os.getenv("9143716305:AAF_BUiPiQDu8GqSau5f61qaZEc51qKKLkE")
+TOKEN = os.getenv("9055515675:AAEBb81-z5sXrWosvQF7xAKbhcAVwjEjtes")
 bot = telebot.TeleBot(TOKEN)
 DB = "calorie.db"
 
